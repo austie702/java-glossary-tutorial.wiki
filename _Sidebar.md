@@ -1,7 +1,7 @@
 ### Home
 ***
 ### [Java Introduction & History](https://github.com/austie702/java-glossary-tutorial/wiki/Java-Introduction-&-History)
-### Syllabus
+### [Syllabus](https://github.com/austie702/java-glossary-tutorial/wiki/Syllabus)
 ### [Glossary | Master List](https://github.com/austie702/java-glossary-tutorial/wiki/Glossary-%7C-Master-List)
 
 * Access Modifiers
