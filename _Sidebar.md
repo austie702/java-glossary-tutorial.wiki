@@ -1,4 +1,4 @@
-### Home
+### [Home](https://github.com/austie702/java-glossary-tutorial/wiki)
 ***
 ### [Java Introduction & History](https://github.com/austie702/java-glossary-tutorial/wiki/Java-Introduction-&-History)
 ### [Syllabus](https://github.com/austie702/java-glossary-tutorial/wiki/Syllabus)
