@@ -1,6 +1,6 @@
-# Java I - JDK and Java Classes
-
 ## Monday
+### Java I - JDK and Java Classes
+
 ### Student should be able to:
 
 * using the standard Java Development Kit (JDK), enter source code, generate bytecode, prepare a shippable application (JAR file), execute that application and view the application’s output.
