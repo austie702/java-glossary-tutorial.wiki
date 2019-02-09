@@ -1,8 +1,8 @@
 ### Home
 ***
-### Java Introduction & History
-### Glossary | Master List
+### [Java Introduction & History](https://github.com/austie702/java-glossary-tutorial/wiki/Java-Introduction-&-History)
 ### Syllabus
+### [Glossary | Master List](https://github.com/austie702/java-glossary-tutorial/wiki/Glossary-%7C-Master-List)
 
 * Access Modifiers
 * Data Types
