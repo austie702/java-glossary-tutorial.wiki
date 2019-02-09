@@ -21,8 +21,8 @@ Integer types can hold whole numbers such as 123 and −96. The size of the valu
 | int   | 4 bytes | −2,147,483,648 to 2,147,483,647                        |
 | long  | 8 bytes | 9,223,372,036,854,775,808 to 9,223,372,036,854,755,807 |
 	   
-The range of values is calculated as −(2n−1) to (2n−1)−1; where n is the number of bits required. For example, the byte data type requires 1 byte = 8 bits. Therefore, the range of values that can be stored in the byte data type is −(28−1) to (28−1)−1
-= −27 to (27) -1
+The range of values is calculated as −(2<sup>n-1</sup>) to (2<sup>n-1</sup>)−1; where n is the number of bits required. For example, the byte data type requires 1 byte = 8 bits. Therefore, the range of values that can be stored in the byte data type is −(2<sup>8-1</sup>) to (2<sup>8-1</sup>)−1
+= −2<sup>7</sup>to (2<sup>7</sup>)-1
 = −128 to 127
 
 https://www.sitepoint.com/beginning-java-data-types-variables-and-arrays/
