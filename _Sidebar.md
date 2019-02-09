@@ -1,3 +1,0 @@
-Home
-TOC
-Authors
