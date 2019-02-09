@@ -9,6 +9,12 @@
 
 * craft multiple Java Classes which include comments, constructors, static and instance variables (fields), accessors, public and private methods and instantiate and use Objects of these classes.
 
+### Glossary
+
+* JDK
+* Loops
+* etc...
+
 ## Tuesday
 ### Java II - IntelliJ and Language Fundamentals
 
@@ -26,6 +32,12 @@
 
 *Project:* [WordCount](https://github.com/LambdaSchool/java-WordCount)
 
+### Glossary
+
+* JDK
+* Loops
+* etc...
+
 ## Wednesday
 ### Java III - Interfaces and Closures
 
@@ -39,6 +51,12 @@
 
 *Project:* [Animal Kingdom](https://github.com/LambdaSchool/java-AnimalKingdom.git)
 
+### Glossary
+
+* JDK
+* Loops
+* etc...
+
 ## Thursday
 ### Java IV - IntelliJ Deep Dive, Dependencies
 
@@ -50,7 +68,7 @@
 
 * use and implement code annotations, dependencies, dependency injections, and Java libraries.
 
-## Glossary
+### Glossary
 
 * JDK
 * Loops
