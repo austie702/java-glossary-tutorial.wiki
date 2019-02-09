@@ -1,4 +1,4 @@
-# Lambda School | Java
+## Lambda School | Java
 
 Welcome to the java-glossary-tutorial wiki!
 
@@ -8,6 +8,6 @@ This project is created by students, for students. There are many other concepts
 
 This will be a living document, subject to change without notice. Always feel free to message the authors in the school Slack channel for suggestions, comments, critiques, etc. 
 
-# So What Next?
+## So What Next?
 We recommend you begin by reading a very short read about the [history of Java](https://github.com/austie702/java-glossary-tutorial/wiki/Java-Introduction-&-History). Knowing what sets it apart in the coding ecosystem will give every step you take better footing. 
 
