@@ -1,7 +1,7 @@
 # java-glossary-tutorial
 
 **Week 01**
-*Access Modifiers in Java*
+*[Access Modifiers in Java](https://github.com/austie702/java-glossary-tutorial/wiki/Data-Types)*
 - public
 - protected
 - private
