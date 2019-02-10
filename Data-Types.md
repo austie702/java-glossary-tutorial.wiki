@@ -10,8 +10,9 @@ Data types in Java are classified into two types:
 Non-primitives, unlike primitives, store references rather than values. 
 
 #### Primitive Data Types
-1. Integer
-Integer types can hold whole numbers such as 123 and −96. The size of the values that can be stored depends on the integer type that we choose.
+1. **Integer**
+
+    Integer types can hold whole numbers such as 123 and −96. The size of the values that can be stored depends on the integer type that we choose.
 
 
 | Type  | Size    | Range of values that can be stored                     |
